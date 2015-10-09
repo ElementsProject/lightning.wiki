@@ -1,0 +1,3 @@
+Friendly with people, critical with code!
+
+Ask [Rusty](https://github.com/rustyrussell/)...
