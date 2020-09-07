@@ -22,3 +22,6 @@ This is mainly a TODO List for our upcoming version:
 ## Specification
 
 ## Implementation
+
+- Fuzz testing coverage (@darosior)
+- A friendlier hsmtools (descriptors, ..) (@darosior)
