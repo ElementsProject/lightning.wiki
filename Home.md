@@ -1,3 +1,24 @@
-Welcome to the lightning development wiki!
+# Welcome to the lightning development wiki!
 
-There's very little here yet, but please contribute to the [[Helping|Helping]] page, our TODO list!
+This is mainly a TODO List for our upcoming version:
+
+# Aiming for next release:
+
+## Specification
+
+- Offers (@rustyrussell)
+
+## Implementation
+
+- Offers first draft (@rustyrussell)
+- Track HM invoices paid with secrets included (@rustyrussell)
+- Switch all routing to use common/gossmap (@rustyrussell)
+- Random routing implementation (@rustyrussell)
+- Avoid 100-block rewind on startup (@rustyrussell)
+- Shepherd for pending transactions (@rustyrussell)
+
+# Aspirational:
+
+## Specification
+
+## Implementation
