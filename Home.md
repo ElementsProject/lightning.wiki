@@ -2,7 +2,7 @@
 
 This is mainly a TODO List for our upcoming version:
 
-# Aiming for next release (0.9.2):
+# Aiming for next release (0.9.2 freeze ~2020.11.10):
 
 ## Specification
 
