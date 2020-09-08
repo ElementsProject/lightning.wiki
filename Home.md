@@ -16,6 +16,8 @@ This is mainly a TODO List for our upcoming version:
 - Random routing implementation (@rustyrussell)
 - Avoid 100-block rewind on startup (@rustyrussell)
 - Shepherd for pending transactions (@rustyrussell)
+- Plugin hook determinate order #4005 (@m-schmoock)
+- Event notification channel_state_changed #4018 (@m-schmoock)
 
 # Aspirational:
 
@@ -25,3 +27,4 @@ This is mainly a TODO List for our upcoming version:
 
 - Fuzz testing coverage (@darosior)
 - A friendlier hsmtools (descriptors, ..) (@darosior)
+- decommission #3550 (@m-schmoock)
