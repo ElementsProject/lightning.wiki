@@ -2,7 +2,7 @@
 
 This is mainly a TODO List for our upcoming version:
 
-# Aiming for next release:
+# Aiming for next release (0.9.2):
 
 ## Specification
 
