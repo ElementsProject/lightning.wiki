@@ -17,7 +17,7 @@ This is mainly a TODO List for our upcoming version:
 - Avoid 100-block rewind on startup (@rustyrussell)
 - Shepherd for pending transactions (@rustyrussell)
 - Plugin hook determinate order #4005 (@m-schmoock)
-- Event notification channel_state_changed #4020 (@m-schmoock)
+- Add 'reason' to `channel_state_changed` hook #4027 (@m-schmoock)
 
 # Aspirational:
 
@@ -27,4 +27,4 @@ This is mainly a TODO List for our upcoming version:
 
 - Fuzz testing coverage (@darosior)
 - A friendlier hsmtools (descriptors, ..) (@darosior)
-- decommission #3550 (@m-schmoock)
+- Decommission as shipped C plugin #3550 (@m-schmoock)
