@@ -18,6 +18,7 @@ This is mainly a TODO List for our upcoming version:
 - Shepherd for pending transactions (@rustyrussell)
 - Plugin hook determinate order [#4005](https://github.com/ElementsProject/lightning/issues/4005) (@m-schmoock)
 - Add 'reason' to `channel_state_changed` hook [#4027](https://github.com/ElementsProject/lightning/issues/4027) (@m-schmoock)
+- Dual funding first draft as experimental, with multifundchannel support (@niftynei)
 
 # Aspirational:
 
