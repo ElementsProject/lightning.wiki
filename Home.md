@@ -7,6 +7,7 @@ This is mainly a TODO List for our upcoming version:
 ## Specification
 
 - Offers (@rustyrussell)
+- Dual funding draft published (@niftynei)
 
 ## Implementation
 
