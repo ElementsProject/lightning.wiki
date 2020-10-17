@@ -20,6 +20,7 @@ This is mainly a TODO List for our upcoming version:
 - Plugin hook determinate order [#4005](https://github.com/ElementsProject/lightning/issues/4005) (@m-schmoock)
 - Add 'reason' to `channel_state_changed` hook [#4027](https://github.com/ElementsProject/lightning/issues/4027) (@m-schmoock)
 - Dual funding draft impl behind experimental features flag, with multifundchannel support (@niftynei)
+- Add a `getoutputdescriptor [xpriv=false]` command to the `hsmtool` (@darosior)
 
 # Aspirational:
 
