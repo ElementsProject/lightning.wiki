@@ -22,7 +22,7 @@ This is mainly a TODO List for our upcoming version:
 - Add 'reason' to `channel_state_changed` hook [#4027](https://github.com/ElementsProject/lightning/issues/4027) (@m-schmoock)
   - Addressed by [#4126](https://github.com/ElementsProject/lightning/pull/4126)
 - Dual funding draft impl behind experimental features flag, with multifundchannel support (@niftynei)
-- Add a `getoutputdescriptor [xpriv=false]` command to the `hsmtool` (@darosior)
+- Add a `getoutputdescriptor [xpriv=false]` command to the `hsmtool` (@darosior) https://github.com/ElementsProject/lightning/pull/4171
 
 # Aspirational:
 
