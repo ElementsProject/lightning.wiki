@@ -17,7 +17,7 @@ This is mainly a TODO List for our upcoming version:
 - Random routing implementation (@rustyrussell)
 - Avoid 100-block rewind on startup (@rustyrussell)
 - Shepherd for pending transactions (@rustyrussell)
-- Dual funding draft impl with multifundchannel support (@niftynei)
+- ~Dual funding draft impl with multifundchannel support (@niftynei)~
 - Dual funding RBF support (@niftynei)
 - Dual funding PoDLE implementation (@niftynei)
 
