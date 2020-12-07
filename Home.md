@@ -10,7 +10,7 @@
  - [ ] Handle logs in a plugin instead of the in-memory log
  - [ ] Stream all logs to plugins (avoiding cycles)
 
-## @rustyrussell
+## rustyrussell
 - [ ] Offers
 - [ ] Track HM invoices paid with secrets included
 - [ ] Switch all routing to use common/gossmap
