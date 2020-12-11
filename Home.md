@@ -25,10 +25,13 @@
 - [ ] balance of accounts plugin
 - [ ] Interactive close?
 
+## darosior
+- [ ] Hsmtool to take passwords from stdin (https://github.com/ElementsProject/lightning/issues/4186)
+- [ ] Fuzz target for all things JSON parsing
+
 ## Backlog
  - [ ] Route blinding
  - [ ] Re-anchoring / Splicing specification + implementation
- - [ ] A friendlier hsmtools (descriptors, ..) (@darosior)
  - [ ] Decommission as shipped C plugin [#3550](https://github.com/ElementsProject/lightning/issues/3550) (@m-schmoock)
 
 
