@@ -26,9 +26,9 @@
 - [ ] Interactive close?
 
 ## darosior
-- [ ] Hsmtool to take passwords from stdin (https://github.com/ElementsProject/lightning/issues/4186)
-- [ ] `hsm_secret` encryption and `hsmtool` cleanups
-- [ ] `hsm_secret` encryption fuzz testing
+- [x] Hsmtool to take passwords from stdin (Done in #4303)
+- [x] `hsm_secret` encryption and `hsmtool` cleanups (Done in #4307)
+- [x] `hsm_secret` encryption fuzz testing (Done in #4307)
 - [ ] Fuzz target for all things JSON parsing
 
 ## Backlog
