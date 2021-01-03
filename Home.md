@@ -27,6 +27,8 @@
 
 ## darosior
 - [ ] Hsmtool to take passwords from stdin (https://github.com/ElementsProject/lightning/issues/4186)
+- [ ] `hsm_secret` encryption and `hsmtool` cleanups
+- [ ] `hsm_secret` encryption fuzz testing
 - [ ] Fuzz target for all things JSON parsing
 
 ## Backlog
