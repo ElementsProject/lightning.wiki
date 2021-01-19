@@ -5,7 +5,7 @@
    - [ ] Investigate parameters with probes
    - [ ] Integrate some new findings into the routing selection (skew towards channels that are more likely to succeed)
    - [ ] Share some of the information learned across payments
- - [ ] Build a fake MPP recipient plugin and probe MPP parameters
+ - [x] Build a fake MPP recipient plugin and probe MPP parameters
    - [ ] Trampoline routing
  - [ ] Handle logs in a plugin instead of the in-memory log
  - [ ] Stream all logs to plugins (avoiding cycles)
