@@ -1,4 +1,4 @@
-# c-lightning v0.9.3 planning (~2021.1.10)
+# c-lightning v0.9.4 planning (~2021.03.10)
 
 ## cdecker
  - [ ] Fine-tune the `pay` parameters
