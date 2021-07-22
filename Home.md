@@ -22,7 +22,7 @@
   - [ ] Simplified commitment protocol
 - [x] JSON schemas for all commands
   - [ ] JSON schemas for notifications & hooks
-- [ ] Keyvalue store for plugins to use
+- [x] Keyvalue store for plugins to use
 - [ ] Random routing implementation
 - [ ] Avoid 100-block rewind on startup
 
