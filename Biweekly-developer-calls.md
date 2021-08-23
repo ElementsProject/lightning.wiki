@@ -1,4 +1,4 @@
-The c-lightning developer calls are every two weeks on Monday at 20:00 UTC on Jitsi. The Jitsi link is announced on the #c-lightning Libera IRC channel just before the meeting.
+The c-lightning developer calls are every two weeks on Monday at 20:00 UTC on Jitsi. The Jitsi link is announced on the #c-lightning Libera IRC channel just before the meeting (in recent weeks it has been https://meet.jit.si/CLightning-Open-Meeting)
 
 The next meeting is on August 23rd 2021 at 20:00 UTC.
 
