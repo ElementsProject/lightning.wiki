@@ -2,6 +2,9 @@ The core lightning developer calls are every two weeks on Tuesday at 05:30am ACS
 
 Timezone converted, the next meeting is on Monday May 02th 2022 at 20:00 UTC.
 
+An ICS calendar entry is available here: https://schmoock.net/Core-Lightning-Meeting.ics
+
+---
 Transcripts from previous meetings are here: https://btctranscripts.com/c-lightning/
 
 - Transcript from March 07th 2022: https://btctranscripts.com/c-lightning/2022-03-07-developer-call/
